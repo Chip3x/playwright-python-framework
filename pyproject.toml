@@ -1,0 +1,19 @@
+[project]
+name = "saucedemo"
+version = "0.1.0"
+description = "UI tests for SauceDemo"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright==1.58.0",
+    "pytest==9.0.2",
+    "pytest-xdist==3.8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v -n 3"
+markers = [
+    "smoke: smoke tests",
+    "ui: ui tests",
+]
